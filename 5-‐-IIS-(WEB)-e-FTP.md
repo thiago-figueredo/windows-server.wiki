@@ -37,7 +37,3 @@ Para configurar o Servidor FTP:
 ## Configurações Avançadas
 
 Ajuste as configurações de autenticação, restrição de IP e domínio, logging e filtragem de requisição do Servidor FTP conforme necessário para garantir a segurança e eficiência do serviço.
-
-## Conclusão
-
-Parabéns por completar este guia! Agora você está preparado para implementar e administrar um ambiente de hospedagem web e compartilhamento de arquivos no Windows Server 2019. Ao aplicar essas técnicas, você garantirá a integridade e segurança dos dados em sua rede.
