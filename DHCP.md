@@ -7,8 +7,16 @@ O Serviço de Configuração Dinâmica de Hosts (DHCP) no Windows Server 2019 fa
 Antes de começar, desative a interface de rede que estava em modo Bridge para evitar conflitos. No Painel de Controle, vá para "Network and Internet" > "Network Connections", selecione a interface de rede e clique em "Disable this network device".
 
 1. Abra o Dashboard do Gerenciador do Servidor e clique em "Manage", depois selecione "Add roles and features".
+
+![](https://raw.githubusercontent.com/thiago-figueredo/windows-server/master/images/iis-03.png)
+
 2. Escolha "Role-based or feature-based installation" e clique em "Next".
+
+![](https://raw.githubusercontent.com/thiago-figueredo/windows-server/master/images/iis-04.png)
+
 3. Selecione o servidor e clique em "Next".
+
+
 4. Marque "DHCP Server" em "Server Roles" e clique em "Next".
 5. Clique em "Next" nas páginas seguintes até chegar em "Confirmation".
 6. Clique em "Install" e, após a instalação, em "Complete DHCP configuration".
