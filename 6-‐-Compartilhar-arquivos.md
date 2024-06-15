@@ -66,6 +66,6 @@ Para criar uma pasta compartilhada:
 
 ![](https://raw.githubusercontent.com/thiago-figueredo/windows-server/master/images/file-05.png)
 
-5. Confirme e crie o compartilhamento.
+4. Confirme e crie o compartilhamento.
 
 ![](https://raw.githubusercontent.com/thiago-figueredo/windows-server/master/images/file-06.png)
