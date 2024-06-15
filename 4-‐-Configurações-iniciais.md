@@ -40,16 +40,12 @@ Para configurar as placas de rede:
 
 ![](https://raw.githubusercontent.com/thiago-figueredo/windows-server/master/images/renaming-server-07.png)
 
-2. Identifique as placas de rede "Ethernet" ou "Ethernet 2".
+2. Identifique as placas de rede "Ethernet" ou "Ethernet 2". Clique no texto azul ao lado da descrição para abrir a janela de conexões de Internet.
 
 ![](https://raw.githubusercontent.com/thiago-figueredo/windows-server/master/images/renaming-server-08.png)
 
-3. Clique no texto azul ao lado da descrição para abrir a janela de conexões de Internet.
-
-![](https://raw.githubusercontent.com/thiago-figueredo/windows-server/master/images/renaming-server-010.png)
-
-4. Renomeie as placas de rede conforme necessário.Configure os endereços IP de acordo com as necessidades de sua rede.
+3. Renomeie as placas de rede conforme necessário.Configure os endereços IP de acordo com as necessidades de sua rede.
 
 ![](https://raw.githubusercontent.com/thiago-figueredo/windows-server/master/images/renaming-server-09.png)
 
-5. Após as configurações, confirme as alterações e reinicie, se necessário. Após concluir essas etapas iniciais, seu servidor estará pronto para instalar os primeiros serviços no Windows Server 2019.
+4. Após as configurações, confirme as alterações e reinicie, se necessário. Após concluir essas etapas iniciais, seu servidor estará pronto para instalar os primeiros serviços no Windows Server 2019.
