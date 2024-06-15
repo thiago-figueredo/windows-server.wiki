@@ -4,7 +4,7 @@ Antes de começar a instalar o Windows Server 2019 em sua máquina virtual, é c
 
 - Se você ainda não configurou uma imagem ISO para inicialização, será solicitado que selecione uma durante o processo de inicialização da máquina virtual. Certifique-se de escolher a ISO do Windows Server 2019 que você instalou anteriormente.
 
-![]()
+![](https://raw.githubusercontent.com/thiago-figueredo/windows-server/master/images/install-iso-01.png)
 
 - Uma vez selecionada a ISO, prossiga clicando em "Montar e Tentar Novo Boot" para iniciar a máquina virtual com a ISO escolhida.
 - Na tela de seleção de idioma, formato de hora e moeda, e teclado ou método de entrada, faça as seleções apropriadas e clique em "Next".
