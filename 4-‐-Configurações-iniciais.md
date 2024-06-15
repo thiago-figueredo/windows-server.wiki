@@ -7,6 +7,9 @@ Nesta seção, nos concentraremos em ajustar as configurações iniciais do serv
 Para começar:
 
 1. Abra o Gerenciador do Servidor (Server Manager).
+
+![](https://raw.githubusercontent.com/thiago-figueredo/windows-server/master/images/renaming-server-01.png)
+
 2. Acesse o menu "Local Server".
 3. Clique no nome do computador, que geralmente é gerado aleatoriamente pelo Windows.
 4. Insira uma descrição para o computador.
