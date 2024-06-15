@@ -58,16 +58,31 @@ Antes de começar, desative a interface de rede que estava em modo Bridge para e
 ## 3. Adicionando uma Reserva DHCP
 
 1. Na página de gerenciamento do DHCP, clique com o botão direito em "Reservations" no menu lateral.
+
+![](https://raw.githubusercontent.com/thiago-figueredo/windows-server/master/images/dhcp-11.png)
+
 2. Selecione "New Reservation..." e configure o nome e o endereço IP da reserva.
+
+![](https://raw.githubusercontent.com/thiago-figueredo/windows-server/master/images/dhcp-12.png)
 
 ## 4. Visualizando as Estatísticas
 
 1. Na página de gerenciamento do DHCP, clique com o botão direito em "IPv4" no menu lateral.
+
+![](https://raw.githubusercontent.com/thiago-figueredo/windows-server/master/images/dhcp-13.png)
+
 2. Selecione "Display Statistics..." para visualizar as estatísticas do servidor DHCP.
+
+![](https://raw.githubusercontent.com/thiago-figueredo/windows-server/master/images/dhcp-14.png)
 
 ## 5. Desabilitando o DHCP
 
 1. Na página de gerenciamento do DHCP, clique com o botão direito no escopo DHCP no menu lateral.
+
+![](https://raw.githubusercontent.com/thiago-figueredo/windows-server/master/images/dhcp-15.png)
+
 2. Selecione "Deactivate" e confirme a ação.
+
+![](https://raw.githubusercontent.com/thiago-figueredo/windows-server/master/images/dhcp-16.png)
 
 Com esses passos, você configurou e está pronto para administrar seu Servidor DHCP no Windows Server 2019.
