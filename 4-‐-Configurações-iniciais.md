@@ -48,8 +48,8 @@ Para configurar as placas de rede:
 
 ![](https://raw.githubusercontent.com/thiago-figueredo/windows-server/master/images/renaming-server-010.png)
 
-4. Renomeie as placas de rede conforme necessário.
-5. Configure os endereços IP de acordo com as necessidades de sua rede.
-6. Após as configurações, confirme as alterações e reinicie, se necessário.
+4. Renomeie as placas de rede conforme necessário.Configure os endereços IP de acordo com as necessidades de sua rede.
 
-Após concluir essas etapas iniciais, seu servidor estará pronto para instalar os primeiros serviços no Windows Server 2019.
+![](https://raw.githubusercontent.com/thiago-figueredo/windows-server/master/images/renaming-server-09.png)
+
+5. Após as configurações, confirme as alterações e reinicie, se necessário. Após concluir essas etapas iniciais, seu servidor estará pronto para instalar os primeiros serviços no Windows Server 2019.
