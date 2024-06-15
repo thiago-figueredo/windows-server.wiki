@@ -69,18 +69,3 @@ Para criar uma pasta compartilhada:
 5. Confirme e crie o compartilhamento.
 
 ![](https://raw.githubusercontent.com/thiago-figueredo/windows-server/master/images/file-06.png)
-
-## 4. Criando Pasta de Acesso Restrito
-
-Para criar uma pasta com acesso apenas para administradores:
-
-1. Crie uma nova pasta compartilhada seguindo os passos anteriores.
-2. Configure as permissões para permitir apenas acesso de administradores.
-
-## 5. Adicionando Template de Bloqueio em uma Pasta
-
-Para adicionar um template de bloqueio em uma pasta:
-
-1. No "File Server Resource Manager", vá para "File Screening Management" > "File Screens" e inicie o assistente para criar um novo screen.
-2. Defina o caminho da pasta e personalize as propriedades do template, como grupos de arquivos a serem bloqueados e geração de relatórios.
-3. Salve as propriedades como um novo template, se desejar.
