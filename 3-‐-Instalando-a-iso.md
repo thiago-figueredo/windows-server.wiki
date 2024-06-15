@@ -30,6 +30,7 @@ Antes de começar a instalar o Windows Server 2019 em sua máquina virtual, é c
 - Aguarde enquanto o Windows Server finaliza as configurações iniciais. Após a conclusão da instalação, você será direcionado para a tela de login do Windows Server 2019.
 
 ![](https://raw.githubusercontent.com/thiago-figueredo/windows-server/master/images/install-iso-08.png)
-Agora, você pode prosseguir para a próxima etapa do processo de configuração do servidor.
+
+- Agora, você pode prosseguir para a próxima etapa do processo de configuração do servidor.
 
 ![](https://raw.githubusercontent.com/thiago-figueredo/windows-server/master/images/install-iso-09.png)
