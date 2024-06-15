@@ -11,6 +11,9 @@ O Windows Server 2019 oferece uma plataforma robusta para implantar e gerenciar 
 Para instalar o Servidor Web (IIS):
 
 1. Abra o Dashboard do Gerenciador do Servidor e clique em "Manage", e então em "Add roles and features".
+
+![](https://raw.githubusercontent.com/thiago-figueredo/windows-server/master/images/iss-01.png)
+
 2. Siga o assistente de instalação, selecionando "Role-based or feature-based installation" e marcando "Web Server (IIS)".
 3. Certifique-se de incluir as funcionalidades necessárias para o Servidor Web.
 4. Após a instalação, verifique se o servidor está funcionando acessando o localhost no navegador.
