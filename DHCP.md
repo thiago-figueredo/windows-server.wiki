@@ -16,21 +16,44 @@ Antes de começar, desative a interface de rede que estava em modo Bridge para e
 
 3. Selecione o servidor e clique em "Next".
 
+![](https://raw.githubusercontent.com/thiago-figueredo/windows-server/master/images/dhcp-02.png)
 
 4. Marque "DHCP Server" em "Server Roles" e clique em "Next".
+
+![](https://raw.githubusercontent.com/thiago-figueredo/windows-server/master/images/dhcp-03.png)
+
 5. Clique em "Next" nas páginas seguintes até chegar em "Confirmation".
+
+![](https://raw.githubusercontent.com/thiago-figueredo/windows-server/master/images/dhcp-04.png)
+
 6. Clique em "Install" e, após a instalação, em "Complete DHCP configuration".
+
+![](https://raw.githubusercontent.com/thiago-figueredo/windows-server/master/images/dhcp-05.png)
+
 7. Siga o assistente e clique em "Commit" e "Close".
+
+![](https://raw.githubusercontent.com/thiago-figueredo/windows-server/master/images/dhcp-06.png)
 
 ## 2. Adicionando Novo Escopo DHCP
 
 1. No Dashboard do Gerenciador do Servidor, vá para "Tools" > "DHCP".
+
+![](https://raw.githubusercontent.com/thiago-figueredo/windows-server/master/images/dhcp-07.png)
+
 2. Clique com o botão direito em "IPv4" no menu lateral e selecione "New Scope...".
+
+![](https://raw.githubusercontent.com/thiago-figueredo/windows-server/master/images/dhcp-08.png)
+
 3. Siga o assistente para configurar o escopo:
    - Nome e descrição do escopo.
    - Intervalo de endereços IP, máscara de sub-rede e gateway padrão.
    - Duração do leasing e configurações de DHCP.
+
+![](https://raw.githubusercontent.com/thiago-figueredo/windows-server/master/images/dhcp-09.png)
+
 4. Ative o escopo ao final do assistente.
+
+![](https://raw.githubusercontent.com/thiago-figueredo/windows-server/master/images/dhcp-10.png)
 
 ## 3. Adicionando uma Reserva DHCP
 
